@@ -6,7 +6,7 @@
         wevre/natural-compare {:mvn/version "0.0.10"}
         etaoin/etaoin {:mvn/version "1.1.44"}
         com.github.liquidz/antq {:git/sha "e26246bf839a1b491e68db5bbf5c6729d14d6668"}
-        io.github.babashka/neil {:git/tag "v0.3.70" :git/sha "2cdd7c6"}}
+        io.github.babashka/neil {:git/tag "v0.3.71" :git/sha "78e11f7"}}
  :tasks {:cli helper.cli/base-opts
          download-deps     {:exec-fn download-deps/task     :doc "bring down Clojure deps"}
          dev               {:exec-fn dev-repl/task          :doc "Launch nREPL for development"}
