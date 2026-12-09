@@ -16,6 +16,8 @@ A release with known breaking changes is marked with:
 
 == Unreleased
 
+* Bumped deps (used during test generation only)
+
 == v1.2.22 - 2026-10-01 [[v1.2.22]]
 
 * Bumped deps (used during test generation only)

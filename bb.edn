@@ -4,8 +4,9 @@
                            :sha "eace48e2e0fcc65a3986d696fb0b910fa5790a1c"}
         version-clj/version-clj {:mvn/version "2.0.3"}
         wevre/natural-compare {:mvn/version "0.0.10"}
-        etaoin/etaoin {:mvn/version "1.1.43"}
-        io.github.babashka/neil {:git/tag "v0.3.70" :git/sha "2cdd7c6"}}
+        etaoin/etaoin {:mvn/version "1.1.44"}
+        com.github.liquidz/antq {:git/sha "e26246bf839a1b491e68db5bbf5c6729d14d6668"}
+        io.github.babashka/neil {:git/tag "v0.3.71" :git/sha "78e11f7"}}
  :tasks {:cli helper.cli/base-opts
          download-deps     {:exec-fn download-deps/task     :doc "bring down Clojure deps"}
          dev               {:exec-fn dev-repl/task          :doc "Launch nREPL for development"}
